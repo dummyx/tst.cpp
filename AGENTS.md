@@ -95,6 +95,18 @@ qwen3-speech/
       asr_pipeline.cpp
       asr_stream_session.cpp
       forced_aligner.cpp
+      ref_impl/
+        gguf_loader.cpp
+        audio_encoder.cpp
+        audio_injection.cpp
+        text_decoder.cpp
+        qwen3_asr.cpp
+        adapter.cpp
+        stream_session.cpp
+        mel_spectrogram.cpp
+        stream_text_assembly.h
+        text_normalization.h
+        timing.h
     c_api/
       qwen3_speech_c.cpp
       qwen3_tts_c.cpp
