@@ -1,0 +1,23 @@
+# Build directories
+build/
+build-*/
+
+# IDE/editor
+.cache/
+.vscode/
+.idea/
+*.swp
+*~
+
+# Compiled objects
+*.o
+*.obj
+*.so
+*.dylib
+*.dll
+*.a
+*.lib
+
+# OS files
+.DS_Store
+Thumbs.db
